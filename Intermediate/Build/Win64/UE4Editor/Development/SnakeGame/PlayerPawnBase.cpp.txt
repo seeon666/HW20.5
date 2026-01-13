@@ -1,0 +1,7 @@
+C:\Users\flesh\Downloads\modulesnake20-master\modulesnake20-master\Intermediate\Build\Win64\UE4Editor\Development\SnakeGame\Definitions.SnakeGame.h
+C:\Users\flesh\Downloads\modulesnake20-master\modulesnake20-master\Source\SnakeGame\PlayerPawnBase.h
+C:\Users\flesh\Downloads\modulesnake20-master\modulesnake20-master\Intermediate\Build\Win64\UE4Editor\Inc\SnakeGame\PlayerPawnBase.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine/Classes/Camera/CameraComponent.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CameraComponent.generated.h
+C:\Users\flesh\Downloads\modulesnake20-master\modulesnake20-master\Source\SnakeGame\SnakeBase.h
+C:\Users\flesh\Downloads\modulesnake20-master\modulesnake20-master\Intermediate\Build\Win64\UE4Editor\Inc\SnakeGame\SnakeBase.generated.h
